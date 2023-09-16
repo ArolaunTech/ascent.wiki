@@ -1,9 +1,14 @@
 ascent - A Trajectory Optimizer for KSP
-=
+=======================================
 
 Lorem ipsum
 
-Wiki contents
--
+Basic usage
+==========
+
+This section is a tutorial on using this tool.
+
+Loading and choosing bodies
+---------------------------
 
 Lorem ipsum
