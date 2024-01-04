@@ -12,7 +12,7 @@ Celestial bodies from many popular systems (Stock, OPM, GPP, JNSQ, and RSS) have
 **3.** Select your celestial body from the "Object" dropdown. The object and its properties should appear below the dropdowns, and you should see this:<br>
 <img src="https://github.com/ArolaunTech/ascent/assets/137230773/9ba251f9-e10d-4557-915f-a05dc1ba3055" alt="Mars description" width="300"/>
 
-The object visualization may not look at all like the real object your have selected. **This is fine!** Just make sure that the properties (mass, radius, atmosphere, etc.) match up.
+The object visualization may not look at all like the real object you have selected. **This is fine!** Just make sure that the properties (mass, radius, atmosphere, etc.) match up.
 
 Loading Custom Bodies
 =====================
