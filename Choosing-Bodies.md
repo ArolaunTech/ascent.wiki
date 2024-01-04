@@ -22,7 +22,7 @@ Oftentimes you will want to load a celestial body not included by default. In or
 
 **2.** Most of the time the code will be in a zip file. Expand this file.<br>
 
-**3.** Find where the mod keeps its .cfg files for defining the planets. Most of the time their names will follow the pattern (Object Name).cfg.
+**3.** Find where the mod keeps its .cfg files for defining the planets. Most of the time their names will follow the pattern (Object Name).cfg.<br>
 <img src="https://github.com/ArolaunTech/ascent/assets/137230773/aeb79b9d-eddf-4a0b-aadf-f2c469a06e4f" alt="cfg folder" height="300"/><br>
 
 **4.** Under the "Body Parameters" section, change the "Object Source" dropdown to "Import .cfg".<br>
